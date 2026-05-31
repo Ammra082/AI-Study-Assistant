@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+pypdf
+unstructured
+python-docx
+python-dotenv
+streamlit
+langchain-huggingface>=0.0.3
