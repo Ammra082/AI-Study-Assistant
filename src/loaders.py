@@ -2,6 +2,13 @@ from pathlib import Path
 from langchain_community.document_loaders import PyPDFLoader, UnstructuredWordDocumentLoader
 
 def load_documents(data_folder="data"):
+    """
+    Loads documents from a specified folder.
+    Args:
+        data_folder (str): The path to the folder containing documents (default is "data").
+    Returns:
+        list: A list of loaded documents.
+    """
     all_docs = []
     path = Path(data_folder)
     
