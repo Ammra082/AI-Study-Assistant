@@ -12,6 +12,11 @@ from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 load_dotenv()
 
 def get_qa_chain():
+    """
+    Get a QA chain with a study assistant and retriever.
+    This function sets up a study assistant with a retriever and a language model.
+    It loads local embeddings, a vector store, and a Groq LLM, and creates a history-aware retriever and a QA prompt.
+    """
     # 1. Load Local Embeddings
     embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
     
