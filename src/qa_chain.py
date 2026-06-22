@@ -12,6 +12,15 @@ from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 load_dotenv()
 
 def get_qa_chain():
+    """
+    Sets up a study assistant QA chain using a Groq LLM and vector store.
+
+    Args: None
+
+    Returns: None
+
+    Raises: FileNotFoundError if the vectorstore is not found.
+    """
     # 1. Load Local Embeddings
     embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
     
