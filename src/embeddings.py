@@ -14,6 +14,12 @@ from langchain_community.vectorstores import FAISS
 load_dotenv()
 
 def create_vector_store():
+    """
+    Creates a local vector store from documents in the data folder.
+
+    Returns: 
+    None
+    """
     # 1. Load Documents
     docs = load_documents("data")
     if not docs:
